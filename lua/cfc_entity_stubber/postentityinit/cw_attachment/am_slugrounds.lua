@@ -1,5 +1,6 @@
 return function()
     local attachment = cfcEntityStubber.getAttachment( "am_slugrounds" )
+    if not attachment then return end
 
     attachment.statModifiers = {
         DamageMult = 7.5,

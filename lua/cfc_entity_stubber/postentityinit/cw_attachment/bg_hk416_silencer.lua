@@ -1,5 +1,6 @@
 return function()
     local attachment = cfcEntityStubber.getAttachment( "bg_hk416_silencer" )
+    if not attachment then return end
 
     attachment.statModifiers = {
         RecoilMult = -0.1,
