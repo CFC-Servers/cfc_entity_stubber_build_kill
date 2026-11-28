@@ -1,5 +1,6 @@
 return function()
     local attachment = cfcEntityStubber.getAttachment( "md_schmidt_shortdot" )
+    if not attachment then return end
 
     attachment.shadowMaskConfig = {
         w = 1,

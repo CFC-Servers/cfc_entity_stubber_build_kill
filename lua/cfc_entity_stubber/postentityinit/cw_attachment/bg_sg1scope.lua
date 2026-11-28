@@ -1,5 +1,6 @@
 return function()
     local attachment = cfcEntityStubber.getAttachment( "bg_sg1scope" )
+    if not attachment then return end
 
     attachment.shadowMaskConfig = {
         w = 1,
