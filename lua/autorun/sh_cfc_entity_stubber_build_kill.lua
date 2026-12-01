@@ -10,7 +10,11 @@ hook.Add( "PreRegisterSWEP", "CFC_EntityStubber_CustomPatches", function( swep )
         swep.Spawnable = false
     end
 
-    if swep and swep.Category == "M9K Pistols" then
+    if swep and string.find( swep.Category, "M9K" ) then
         swep.CanShootWhileRunning = true
+    end
+
+    if swep and swep.Category == "CW 2.0" then
+        swep.SprintingEnabled = false
     end
 end )
