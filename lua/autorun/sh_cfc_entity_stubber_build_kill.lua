@@ -5,16 +5,18 @@ hook.Add( "EasyRocketJumps_ScaleDamage", "DisableNitroReduction", function( _ent
 end )
 
 hook.Add( "PreRegisterSWEP", "CFC_EntityStubber_CustomPatches", function( swep )
-    if swep and swep.Category == "Simple Weapons: Half-Life 2" then
+    if not swep then return end
+    if not swep.Category then return end
+    if swep.Category == "Simple Weapons: Half-Life 2" then
         swep.AdminOnly = true
         swep.Spawnable = false
     end
 
-    if swep and string.find( swep.Category, "M9K" ) then
+    if string.find( swep.Category, "M9K" ) then
         swep.CanShootWhileRunning = true
     end
 
-    if swep and swep.Category == "CW 2.0" then
+    if swep.Category == "CW 2.0" then
         swep.SprintingEnabled = false
     end
 end )
