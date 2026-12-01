@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.CanRicochet = true
     weapon.CanPenetrate = false
     weapon.ReloadSpeed = 1.1

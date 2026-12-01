@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.HipSpread = 0.005
     weapon.AimSpread = 0.005
     weapon.MaxSpreadInc = 0.01

@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.ReloadSpeed = 1.2
     weapon.VelocitySensitivity = 1.2
     weapon.SpreadPerShot = 0.002

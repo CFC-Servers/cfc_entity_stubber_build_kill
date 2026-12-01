@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.SpreadCooldown = 0.05
     weapon.HipSpread = 0.05
     weapon.AimBreathingEnabled = false

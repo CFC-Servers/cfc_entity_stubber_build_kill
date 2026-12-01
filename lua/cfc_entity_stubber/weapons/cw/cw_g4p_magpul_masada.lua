@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.ReloadSpeed = 1.4
     weapon.HipSpread = 0.04
     weapon.CanRicochet = true

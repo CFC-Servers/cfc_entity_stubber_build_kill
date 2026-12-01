@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.Damage = 30
     weapon.ReloadSpeed = 1.3
     weapon.HipSpread = 0.03

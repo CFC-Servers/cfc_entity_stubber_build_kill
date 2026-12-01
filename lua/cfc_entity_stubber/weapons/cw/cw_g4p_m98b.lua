@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.Damage = 110
     weapon.AimBreathingEnabled = false
     weapon.AimSpread = 0.00001

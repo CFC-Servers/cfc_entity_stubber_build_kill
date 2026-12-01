@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.ReloadSpeed = 1.2
     weapon.DeployTime = 0
     weapon.HolsterTime = 0

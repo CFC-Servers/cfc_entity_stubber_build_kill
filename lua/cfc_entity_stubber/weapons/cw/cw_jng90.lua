@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.Damage = 120
     weapon.AimSpread = 0.00001
     weapon.VelocitySensitivity = 1

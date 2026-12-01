@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.HipSpread = 0.02
     weapon.VelocitySensitivity = 2.0
     weapon.FireDelay = 0.1

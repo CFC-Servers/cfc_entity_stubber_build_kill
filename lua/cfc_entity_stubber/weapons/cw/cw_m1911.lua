@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.AimSpread = 0.001
     weapon.HipSpread = 0.02
     weapon.SpreadPerShot = 0.0005

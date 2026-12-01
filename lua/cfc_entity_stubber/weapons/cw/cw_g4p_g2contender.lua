@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.Attachments = {}
     weapon.Recoil = 60
     weapon.Shots = 18

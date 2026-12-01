@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.VelocitySensitivity = 0
     weapon.Recoil = 6
     weapon.Damage = 12

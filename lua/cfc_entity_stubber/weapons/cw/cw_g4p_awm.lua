@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.Recoil = 15
     weapon.Damage = 105
     weapon.AimBreathingEnabled = false

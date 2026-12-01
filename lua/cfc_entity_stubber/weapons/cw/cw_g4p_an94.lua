@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.ReloadSpeed = 1.4
     weapon.VelocitySensitivity = 0
     weapon.Damage = 35

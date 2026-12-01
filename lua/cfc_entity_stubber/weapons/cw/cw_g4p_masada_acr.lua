@@ -1,5 +1,4 @@
 return function( weapon )
-
     weapon.VelocitySensitivity = 0
     weapon.Damage = 27
     weapon.DeployTime = 0
