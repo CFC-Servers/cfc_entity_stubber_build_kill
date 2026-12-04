@@ -59,7 +59,6 @@ hook.Add( "PreRegisterSWEP", "CFC_EntityStubber_CustomPatches", function( swep, 
     end
 
     if swep.Category == "CW 2.0" then
-        swep.SprintingEnabled = false
         swep.SubCategory = CWCategories[class] or "Other"
     end
 end )
